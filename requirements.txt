@@ -1,0 +1,8 @@
+langgraph
+langchain
+langchain-ollama
+langchain-community
+chromadb
+streamlit
+pydantic
+duckduckgo-search
